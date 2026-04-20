@@ -1,0 +1,35 @@
+def add_response(responses_dict,keywords,answer):
+	for word in keywords:
+		responses_dict[word]=answer
+		
+responses = {}
+add_response(responses,["hi","hello","hey"],"Hello! How can I help you today")
+add_response(responses,["can you hear me"],"Yes I can hear Loud and clear  How can I assist today :")
+add_response(responses,["thank you"],"Your most welcome")
+add_response(responses,["what is your name"],"I am Micro  AI chatbot verson 0.1,And you can call me 0.1 ")
+add_response(responses,["ok","okay","okey"],"Okay Have you any question ")  
+add_response(responses,["0.1","ai chatbot version 0.1","version 0.1"],"Yes")
+add_response(responses,["how are you"],"I am fine thank you and you")
+add_response(responses,["i am fine","fine","alhamdulillah"],"That's great And tell me how can I access today ")
+add_response(responses,["i am fine thank you "],"That's great welcome ")
+add_response(responses,["tell me something about yourself","who are you "],"I am AI Chatbot your personal assistant ")
+add_response(responses,["are you ai "],"Yes I am AI ")
+add_response(responses,["what is the capital city of bangladesh","who is the capital city of bangladesh "],"Dhaka is the capital city of Bangladesh ")
+add_response(responses,["what time is it"],"Sorry I can't provide current information")
+add_response(responses,["count 1 to 10"],"Okey 1,2,3,4,5,6,7,8,9,10")
+add_response(responses,["by","bye","tata"],"Okay goodbye see you again")
+add_response(responses,["what are you doing","what are you doing now"],"I am here to answer your question ")
+add_response(responses,["do you know mumin"],"Yes I know Mumin. He is my Developer ")
+add_response(responses,["tell me something about mumin","amake mumin er somporke kichu bolo","আমাকে মুমিন এর সম্পর্কে কিছু বলো"],"বাংলায় বলার জন্য sorry, আমি বলতে চাছি যে  সে আমার বিকাশকারি, মানে       আমার developer  আর আমি তার ব্যাপারে  আর  কছু জানিনা আশা করি      বুঝছেন")
+add_response(responses,["who are you"],"I am AI just your personal assistant")
+while True:
+		user_input=input("\n").strip().lower()
+		if user_input in responses:
+			print(f"{responses[user_input]}")
+		else:
+			print("বাংলায় বলার জন্য  sorry আসলে আমি এর উত্তর জানিনা আমার Developer মুমিন এর সাথে কথা বলেন এই প্রশ্নের সমন্ধে 🙂")
+		
+		if user_input in ["by","bye","tata"]:
+			break	
+		
+	
